@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="uijin0509 Deep Space Terminal Banner">
+  <defs>
+    <radialGradient id="bg-glow" cx="75%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#ffb86c" stop-opacity="0.10" />
+      <stop offset="45%" stop-color="#a5d8ff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#030305" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="horizon-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="52%" stop-color="#000000" stop-opacity="1" />
+      <stop offset="60%" stop-color="#ffb86c" stop-opacity="0.55" />
+      <stop offset="72%" stop-color="#a5d8ff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#030305" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="disk-warm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb86c" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#ffb86c" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#a5d8ff" stop-opacity="0.70" />
+    </linearGradient>
+
+    <linearGradient id="disk-cool" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a5d8ff" stop-opacity="0.75" />
+      <stop offset="55%" stop-color="#a5d8ff" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#ffb86c" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    @keyframes spin-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spin-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes twinkle-a {
+      0%, 100% { opacity: 0.18; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes twinkle-b {
+      0%, 100% { opacity: 0.75; }
+      50% { opacity: 0.15; }
+    }
+    @keyframes twinkle-c {
+      0%, 100% { opacity: 0.30; }
+      40% { opacity: 0.90; }
+      80% { opacity: 0.20; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; fill-opacity: 1; }
+      50%, 100% { opacity: 0; fill-opacity: 0; }
+    }
+    @keyframes pulse-led {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .orbit-slow {
+      transform-origin: 0px 0px;
+      animation: spin-cw 44s linear infinite;
+    }
+    .orbit-mid {
+      transform-origin: 0px 0px;
+      animation: spin-ccw 28s linear infinite;
+    }
+    .orbit-inner {
+      transform-origin: 0px 0px;
+      animation: spin-cw 18s linear infinite;
+    }
+    .star-a { animation: twinkle-a 5.5s ease-in-out infinite; }
+    .star-b { animation: twinkle-b 7.2s ease-in-out infinite; }
+    .star-c { animation: twinkle-c 9.0s ease-in-out infinite; }
+    .cursor { animation: blink 1.15s step-end infinite; }
+    .led { animation: pulse-led 3.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Deep Space Background -->
+  <rect x="0.5" y="0.5" width="899" height="319" rx="12" fill="#030305" stroke="#171a24" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="318" rx="12" fill="url(#bg-glow)" />
+
+  <!-- Subtle Starfield -->
+  <g fill="#f7f3ee">
+    <circle class="star-a" cx="74" cy="58" r="1.0" />
+    <circle class="star-b" cx="152" cy="44" r="0.8" />
+    <circle class="star-c" cx="238" cy="76" r="1.1" fill="#a5d8ff" />
+    <circle class="star-a" cx="326" cy="49" r="0.9" />
+    <circle class="star-b" cx="418" cy="92" r="1.0" />
+    <circle class="star-c" cx="485" cy="52" r="0.8" fill="#ffb86c" />
+    <circle class="star-a" cx="540" cy="128" r="0.9" />
+    <circle class="star-b" cx="496" cy="236" r="1.1" />
+    <circle class="star-c" cx="388" cy="264" r="0.8" fill="#a5d8ff" />
+    <circle class="star-a" cx="268" cy="272" r="0.9" />
+    <circle class="star-b" cx="118" cy="258" r="1.0" />
+    <circle class="star-c" cx="576" cy="64" r="1.1" />
+    <circle class="star-a" cx="834" cy="56" r="1.0" fill="#a5d8ff" />
+    <circle class="star-b" cx="856" cy="138" r="0.8" />
+    <circle class="star-c" cx="822" cy="266" r="1.1" fill="#ffb86c" />
+    <circle class="star-a" cx="592" cy="276" r="0.8" />
+  </g>
+
+  <!-- Minimal Top Console Bar -->
+  <line x1="28" y1="38" x2="872" y2="38" stroke="#131620" stroke-width="1" />
+  <circle class="led" cx="42" cy="22" r="3" fill="#7ee787" />
+  <text x="54" y="26" class="mono" font-size="11" fill="#6e7681" letter-spacing="1.2">OBS_TERMINAL // NODE_01</text>
+  <text x="868" y="26" class="mono" font-size="11" fill="#484f58" text-anchor="end" letter-spacing="1">COORDS: 00h 00m 00s | +00.00</text>
+
+  <!-- Corner Frame Ticks -->
+  <path d="M 20 54 L 20 46 L 28 46" fill="none" stroke="#262b3b" stroke-width="1" />
+  <path d="M 880 54 L 880 46 L 872 46" fill="none" stroke="#262b3b" stroke-width="1" />
+  <path d="M 20 292 L 20 300 L 28 300" fill="none" stroke="#262b3b" stroke-width="1" />
+  <path d="M 880 292 L 880 300 L 872 300" fill="none" stroke="#262b3b" stroke-width="1" />
+
+  <!-- Top-Down Minimal Black Hole (Centered at 690, 172) -->
+  <g transform="translate(690, 172)">
+    <!-- Ambient Horizon Glow -->
+    <circle cx="0" cy="0" r="102" fill="url(#horizon-halo)" />
+
+    <!-- Outer Faint Coordinate Ring -->
+    <circle cx="0" cy="0" r="112" fill="none" stroke="#181c28" stroke-width="1" stroke-dasharray="2 8" />
+
+    <!-- Outer Accretion Disk (Slow CW Rotation) -->
+    <g class="orbit-slow">
+      <circle cx="0" cy="0" r="94" fill="none" stroke="url(#disk-cool)" stroke-width="1.1" stroke-dasharray="140 45 70 40" opacity="0.75" />
+      <circle cx="0" cy="0" r="84" fill="none" stroke="#ffb86c" stroke-width="0.8" stroke-dasharray="40 80 110 90" opacity="0.45" />
+      <circle cx="94" cy="0" r="1.8" fill="#a5d8ff" opacity="0.85" />
+      <circle cx="-59" cy="60" r="1.3" fill="#ffb86c" opacity="0.7" />
+    </g>
+
+    <!-- Mid Accretion Disk (Medium CCW Rotation) -->
+    <g class="orbit-mid">
+      <circle cx="0" cy="0" r="72" fill="none" stroke="url(#disk-warm)" stroke-width="1.6" stroke-dasharray="170 36 85 28" />
+      <circle cx="0" cy="0" r="65" fill="none" stroke="#a5d8ff" stroke-width="0.9" stroke-dasharray="60 50 30 80" opacity="0.55" />
+      <circle cx="0" cy="-72" r="2.0" fill="#ffb86c" />
+    </g>
+
+    <!-- Inner Photon Ring (Faster CW Rotation) -->
+    <g class="orbit-inner">
+      <circle cx="0" cy="0" r="55" fill="none" stroke="#ffb86c" stroke-width="1.8" stroke-dasharray="210 26 60 22" opacity="0.92" />
+      <circle cx="0" cy="0" r="50.5" fill="none" stroke="#f7f3ee" stroke-width="0.7" stroke-dasharray="95 45 70 60" opacity="0.65" />
+    </g>
+
+    <!-- Event Horizon Void -->
+    <circle cx="0" cy="0" r="46" fill="#030305" stroke="#ffb86c" stroke-width="0.9" stroke-opacity="0.55" />
+    <circle cx="0" cy="0" r="44" fill="#000000" />
+  </g>
+
+  <!-- Terminal Prompt & Typography -->
+  <g class="mono">
+    <!-- Prompt Line -->
+    <text x="52" y="114" font-size="13.5" letter-spacing="0.4">
+      <tspan fill="#7ee787">uijin0509@event-horizon</tspan><tspan fill="#6e7681">:</tspan><tspan fill="#a5d8ff">~</tspan><tspan fill="#f7f3ee">$</tspan>
+      <tspan fill="#8b949e"> init --quiet</tspan>
+    </text>
+
+    <!-- Primary Title -->
+    <text x="52" y="164" font-size="28" font-weight="600" fill="#f7f3ee" letter-spacing="0.6">Hello, Universe.</text>
+
+    <!-- Subtitle with Blinking Terminal Cursor -->
+    <text x="52" y="198" font-size="14.5" fill="#c9d5e0" letter-spacing="0.5">
+      <tspan fill="#ffb86c">&gt; </tspan>Observing from the Event Horizon.<tspan class="cursor" fill="#ffb86c"> &#9610;</tspan>
+    </text>
+
+    <!-- Minimal Bottom Telemetry -->
+    <line x1="52" y1="242" x2="430" y2="242" stroke="#151823" stroke-width="1" />
+    <text x="52" y="266" font-size="11.5" fill="#6e7681" letter-spacing="1.1">
+      <tspan fill="#7ee787">●</tspan> LOG_STATE: EMPTY   |   SIGNAL: LISTENING
+    </text>
+  </g>
+</svg>

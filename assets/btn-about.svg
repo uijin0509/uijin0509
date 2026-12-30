@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 54" width="860" height="54" role="img" aria-label="[ 01 ] SYSTEM_LOG // About Me">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .dot { animation: pulse 2.8s ease-in-out infinite; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="859" height="53" rx="8" fill="#030305" stroke="#191d2b" stroke-width="1" />
+  <rect x="1" y="11" width="2.5" height="32" rx="1" fill="#ffb86c" opacity="0.85" />
+
+  <!-- Corner Accents -->
+  <path d="M 844 8 L 852 8 L 852 16" fill="none" stroke="#2a3042" stroke-width="1" />
+  <path d="M 844 46 L 852 46 L 852 38" fill="none" stroke="#2a3042" stroke-width="1" />
+
+  <g class="mono" font-size="14" letter-spacing="0.8">
+    <text x="24" y="32">
+      <tspan fill="#ffb86c" font-weight="600">[ 01 ]</tspan>
+      <tspan fill="#f7f3ee" font-weight="600">  SYSTEM_LOG</tspan>
+      <tspan fill="#484f58">  //  </tspan>
+      <tspan fill="#a5d8ff">About Me</tspan>
+    </text>
+  </g>
+
+  <g class="mono" font-size="11" letter-spacing="1.1">
+    <circle class="dot" cx="718" cy="27" r="2.8" fill="#ffb86c" />
+    <text x="832" y="31" fill="#6e7681" text-anchor="end">STANDBY  [+]</text>
+  </g>
+</svg>
