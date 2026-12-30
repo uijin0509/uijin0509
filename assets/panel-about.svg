@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 152" width="860" height="152" role="img" aria-label="SYSTEM_LOG // About Me Console Panel">
+  <style>
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .mono-kr {
+      font-family: ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, 'Pretendard', 'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', monospace, sans-serif;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; fill-opacity: 1; }
+      50%, 100% { opacity: 0; fill-opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    .cursor { animation: blink 1.2s step-end infinite; }
+    .dot { animation: pulse 2.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Dark Terminal Window -->
+  <rect x="0.5" y="0.5" width="859" height="151" rx="8" fill="#030305" stroke="#191d2b" stroke-width="1" />
+  <line x1="1" y1="34" x2="859" y2="34" stroke="#121521" stroke-width="1" />
+
+  <!-- Console Header Bar -->
+  <text x="24" y="22" class="mono" font-size="11.5" letter-spacing="0.5">
+    <tspan fill="#7ee787">$</tspan>
+    <tspan fill="#8b949e"> cat ./logs/system_about.log</tspan>
+  </text>
+  <circle class="dot" cx="696" cy="18" r="2.5" fill="#ffb86c" />
+  <text x="836" y="22" class="mono" font-size="10.5" fill="#6e7681" text-anchor="end" letter-spacing="1">STATE: AWAITING_LOG</text>
+
+  <!-- Main Placeholder Message -->
+  <text x="24" y="72" class="mono-kr" font-size="14" fill="#f7f3ee" letter-spacing="0.3">
+    <tspan fill="#ffb86c" class="mono">&gt; </tspan>아직 기록을 준비 중입니다...<tspan class="cursor" fill="#ffb86c"> &#9610;</tspan>
+  </text>
+
+  <!-- Subtle Observation Telemetry -->
+  <g class="mono" font-size="11.5" fill="#6e7681" letter-spacing="0.4">
+    <text x="24" y="106">// OBSERVER_ID  : <tspan fill="#a5d8ff">uijin0509</tspan></text>
+    <text x="24" y="126">// LOG_BUFFER   : <tspan fill="#8b949e">0 entries recorded — observation terminal initialized.</tspan></text>
+  </g>
+</svg>
